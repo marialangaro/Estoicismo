@@ -1,0 +1,236 @@
+body {
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    background: #1a1a1a;
+}
+
+main {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+header {
+    padding: 300px;
+    text-align: center;
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+     url("https://www.tudoemdia.com/wp-content/uploads/2024/10/principios-estoicos-1024x544.jfif");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+} 
+
+
+footer {
+    background-color: #B6B09F;
+    color: #1a1a1a;
+    text-align: center;
+    padding: 15px;
+    font-size: 16px;
+} 
+
+nav {
+    background-color: #B6B09F;
+    display: flex;
+    justify-content: center;
+    font-size: 20px;
+    line-height: 40px;
+    padding: 6px;
+}
+
+nav a {
+    color: #1a1a1a;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 25px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    transform: translateX(5px);
+    background-color: #EAE4D5;
+}
+
+p.rodape {
+    color: black;
+    font-size: 20px;
+    line-height: 40px;
+    padding: 6px;
+}
+
+
+p {
+    color: #F4EDD3;
+    font-size: 20px;
+    line-height: 40px;
+    padding: 6px;
+}
+
+
+h2 {
+    font-size: 80px;
+    color: #B6B09F;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: #B6B09F; 
+}
+
+
+li {
+    font-size: 20px;
+    color: #F4EDD3;
+    line-height: 40px;
+    margin-bottom: 30px;
+    margin-block: 60px;
+}
+
+
+div.image {
+    display: flex;
+    justify-content: space-around; 
+    align-items: center;
+}
+
+div.image img {
+     max-width: 100%;
+  height: auto; 
+}
+
+div.img img {
+   width: 600px;
+   height: 400px;
+   border-radius: 8px;
+}
+
+div.img {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+div.quadrado {
+    margin-left: 350px;
+    left: 400px;
+    width: 300px;           
+    padding: 20px;        
+    background-color: #F4EDD3; 
+    border: 2px solid #2c3e50; 
+    border-radius: 8px;    
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); 
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+div.quadrado:hover {
+   transform: translateY(-10px);
+   box-shadow: 0 8px 12px rgba(0,0,0,0.2);
+}
+
+div.quadradoo {
+    margin-top: -138px;
+    margin-left: 700px;
+    left: 400px;
+    width: 300px;           
+    padding: 20px;        
+    background-color: #F4EDD3; 
+    border: 2px solid #2c3e50; 
+    border-radius: 8px;    
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); 
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+div.quadradoo:hover {
+   transform: translateY(-10px);
+   box-shadow: 0 8px 12px rgba(0,0,0,0.2);
+}
+
+div.quadrado0 {
+    margin-top: -138px;
+    margin-left: 1050px;
+    left: 400px;
+    width: 300px;           
+    padding: 20px;        
+    background-color: #F4EDD3; 
+    border: 2px solid #2c3e50; 
+    border-radius: 8px;    
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); 
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+div.quadrado0:hover {
+   transform: translateY(-10px);
+   box-shadow: 0 8px 12px rgba(0,0,0,0.2);
+}
+
+.melting-text-container {
+    position: relative;
+    overflow: hidden;
+}
+
+.melting-text {
+    left: 50%;
+    transform: translateX(-50%);
+  color: #EAE4D5;
+    font-size: 150px;
+    font-weight: bold;
+    text-transform: uppercase;
+    background: linear-gradient(90deg, #B6B09F, #F4EDD3, #B6B09F);
+    -webkit-background-clip: text;
+    color: transparent;
+    animation: melt 3s infinite ease-in-out;
+}
+
+.melting-text::before,
+.melting-text::after {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: linear-gradient(90deg, #B6B09F, #F4EDD3, #B6B09F);
+    -webkit-background-clip: text;
+    color: transparent;
+    opacity: 0.5;
+    animation: drip 3s infinite ease-in-out;
+}
+
+.melting-text::after {
+    filter: blur(10px);
+    opacity: 0.3;
+}
+
+@keyframes melt {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(20px); }
+}
+
+@keyframes drip {
+    0%, 100% { transform: scaleY(1); }
+    50% { transform: scaleY(1.5); }
+}
+
+@import url(https://fonts.googleapis.com/css?family=Anonymous+Pro);
+
+.cursor {
+    font-size: 40px;
+    color: #B6B09F;
+    border-right: 2px solid rgba(255,255,255,.75);
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+.typewriter-animation {
+    animation: 
+        typewriter 5s steps(50) 1s 1 normal both,
+        blinkingCursor 500ms steps(50) infinite normal;
+        font-size: 40px;
+        color: #B6B09F;
+}
+
+@keyframes typewriter {
+    from { width: 0; }
+    to { width: 100%; }
+}
+
+@keyframes blinkingCursor {
+    from { border-right-color: rgba(255,255,255,.75); }
+    to { border-right-color: transparent; }
+}

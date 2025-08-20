@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Influência Atual</title>
+  <link rel="stylesheet" href="influencia.css">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div id="top"></div>
+
+<header>
+  <a href="index.html" class="voltar-menu">← Voltar para o menu</a>
+  <h2>Influência Atual</h2>
+  <nav>
+    <a href="#autodominio">Autodomínio emocional</a>
+    <a href="#resiliencia">Resiliência</a>
+    <a href="#valorizacao">Valorização do presente</a>
+    <a href="#foco">Foco no que é controlável</a>
+  </nav>
+</header>
+
+<main>
+  <section class="card" id="autodominio">
+    <h2>Autodomínio emocional</h2>
+    <p>O estoicismo enfatiza a importância de controlar as emoções e lidar com eventos externos de maneira racional. Essa abordagem pode ajudar as pessoas a enfrentar desafios, lidar com o estresse e encontrar serenidade em meio a situações difíceis.</p>
+  </section>
+
+  <section class="card" id="resiliencia">
+    <h2>Resiliência</h2>
+    <p>A filosofia estoica incentiva a aceitação das circunstâncias e a adaptação às mudanças inevitáveis da vida. Isso pode ajudar as pessoas a desenvolverem resiliência e se recuperarem rapidamente de adversidades.</p>
+  </section>
+
+  <section class="card" id="valorizacao">
+    <h2>Valorização do presente</h2>
+    <p>O estoicismo enfatiza a importância de viver o momento presente e encontrar satisfação nas coisas simples da vida. Essa perspectiva pode contribuir para uma maior apreciação do presente e para a busca da felicidade no aqui e agora.</p>
+  </section>
+
+  <section class="card" id="foco">
+    <h2>Foco no que é controlável</h2>
+    <p>O estoicismo ensina a distinguir entre aquilo que podemos controlar e aquilo que não podemos. Isso pode ajudar as pessoas a direcionarem seus esforços e energias para aquilo que está ao seu alcance, evitando desperdício de tempo e energia com preocupações desnecessárias.</p>
+  </section>
+
+  <section class="card">
+    <p>O principal impacto do estoicismo reside em sua influência duradoura na filosofia ocidental, ética, psicologia e até mesmo na literatura, com consequências ainda visíveis na atualidade. Sua ênfase na virtude, razão e aceitação do destino moldou o pensamento ético ocidental, e suas ideias sobre controle mental e resiliência tiveram um impacto significativo na psicologia moderna, particularmente na terapia cognitivo-comportamental.</p>
+  </section>
+
+  <section class="card">
+    <h2>Referências:</h2>
+    <ul>
+      <li><a href="https://brasilescola.uol.com.br/tire-duvidas/o-que-o-estoicismo-influencia-na-atualidade/316394.html">Dúvida - O que o estoicismo influencia na atualidade? - Brasil Escola</a></li>
+      <li><a href="https://estoicismopratico.com/blog/sera-o-estoicismo-a-salvacao-dos-nossos-problemas#:~:text=Em%20fun%C3%A7%C3%A3o%20disso%2C%20vivemos%20e,a%20mente%20calma%20e%20serena">Será o Estoicismo a salvação dos nossos problemas?</a></li>
+    </ul>
+  </section>
+</main>
+
+<a href="#top" class="back-to-top-fixed" id="btnTopo" aria-label="Voltar ao topo">
+  <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="18 15 12 9 6 15"></polyline>
+  </svg>
+</a>
+
+<footer>
+  <p class="rodape">&copy; 2025 Estoicismo - Todos os direitos reservados.</p>
+  <p class="rodape"><strong>Desenvolvido por:</strong> Camilla Bôgo, Maria Langaro e Sophia Scheffer - 1º ano "A"</p>
+  <p class="rodape"><strong>Curso Técnico em Informática Integrado ao Ensino Médio</strong></p>
+  <p class="rodape"><strong>Instituto Federal Catarinense - Campus Fraiburgo</strong></p>
+</footer>
+
+<script>
+  const btnTopo = document.getElementById("btnTopo");
+  window.addEventListener("scroll", function() {
+    if (window.scrollY > 300) {
+      btnTopo.classList.add("show");
+    } else {
+      btnTopo.classList.remove("show");
+    }
+  });
+</script>
+
+</body>
+</html>
